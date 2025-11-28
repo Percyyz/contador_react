@@ -1,0 +1,13 @@
+.titulo-principal{
+    font-size: 20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    text-decoration: double underline;
+    text-shadow: 2px 2px 5px grey;
+}
+.rojo {
+    color:red
+}
+.azul {
+    color: blue;
+}
